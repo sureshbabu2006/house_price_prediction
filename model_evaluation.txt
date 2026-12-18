@@ -1,0 +1,31 @@
+
+HOUSE PRICE PREDICTION
+MODEL EVALUATION RESULTS
+
+Algorithm: Multiple Linear Regression
+
+Dataset: House Price Prediction Dataset
+
+Train-Test Split: 80% Training and 20% Testing
+
+Evaluation Metrics:
+
+1. Mean Absolute Error (MAE)
+   Measures the average absolute difference
+   between actual and predicted house prices.
+
+2. Mean Squared Error (MSE)
+   Measures the average squared difference
+   between actual and predicted house prices.
+
+3. Root Mean Squared Error (RMSE)
+   Measures prediction error in the same unit
+   as house price (Lakhs).
+
+4. R2 Score
+   Measures how well the model explains
+   variations in house prices.
+
+Note:
+Actual metric values will be generated when
+the Python application is executed.
